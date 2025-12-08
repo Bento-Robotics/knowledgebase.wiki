@@ -11,7 +11,10 @@ Auf ROS übersetzt ist "Kommunizierender" Code ein **Node**, der Sender der **Pu
 Publisher und Subscriber sprechen einander über Chatkanäle, den **Topics** an.  
 >Diese Kanäle lassen sich mit `ros2 topic list` ausgeben, und mit `ros2 topic echo <topic name aus list>` abhören.  
 
-Chatkanäle haben aber Limitationen, daher hat ROS auch noch:  
+Die Chatkanäle haben jeweils einen Datentyp.
+z.B. sensor_msgs/msg/Joy für den Joystick
+
+Topics haben aber Limitationen, daher hat ROS auch noch:  
 **Services**, die etwas ausführen und dann Feedback geben (zb der Enable der auf Knopfdruck die Räder aus-/einschaltet)  
 >  Lassen sich mit `ros2 service list` ausgeben  
 
